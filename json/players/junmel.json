@@ -135,7 +135,12 @@
         "clancapital_SEP-OCT_2026": -1,
         "clangames_SEP-OCT_2026": -1,
         "clangamesmaxed_SEP-OCT_2026": -1,
-        "clanscore_SEP-OCT_2026": -1
+        "clanscore_SEP-OCT_2026": -1,
+        "warattack_OCT-NOV_2026": -1,
+        "clancapital_OCT-NOV_2026": -1,
+        "clangames_OCT-NOV_2026": -1,
+        "clangamesmaxed_OCT-NOV_2026": -1,
+        "clanscore_OCT-NOV_2026": -1
     },
     "periods": [
         "JUL-AUG_2024"
@@ -178,7 +183,7 @@
         "rating": "E",
         "ranks": {
             "War Attack": {
-                "rank": 66,
+                "rank": 72,
                 "total_players": 86
             },
             "Clan Capital": {
@@ -201,23 +206,23 @@
         "comparison": {
             "War Attack": {
                 "player": 0,
-                "clan_average": 30.94
+                "clan_average": 32.17
             },
             "Clan Capital": {
                 "player": 0,
-                "clan_average": 75.14
+                "clan_average": 77.35
             },
             "Clan Games": {
                 "player": 0,
-                "clan_average": 2.65
+                "clan_average": 2.72
             },
             "Clan Games Maxed": {
                 "player": 0,
-                "clan_average": 1.03
+                "clan_average": 1.05
             },
             "Clan Score": {
                 "player": 0,
-                "clan_average": 109.77
+                "clan_average": 113.29
             }
         }
     },
@@ -1976,11 +1981,11 @@
                         "Clan Score"
                     ],
                     "y": [
-                        30.94,
-                        75.14,
-                        2.65,
-                        1.03,
-                        109.77
+                        32.17,
+                        77.35,
+                        2.72,
+                        1.05,
+                        113.29
                     ],
                     "type": "bar"
                 }

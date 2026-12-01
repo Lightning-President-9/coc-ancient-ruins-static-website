@@ -135,7 +135,12 @@
         "clancapital_SEP-OCT_2026": 0,
         "clangames_SEP-OCT_2026": 1,
         "clangamesmaxed_SEP-OCT_2026": 0,
-        "clanscore_SEP-OCT_2026": 3
+        "clanscore_SEP-OCT_2026": 3,
+        "warattack_OCT-NOV_2026": -1,
+        "clancapital_OCT-NOV_2026": -1,
+        "clangames_OCT-NOV_2026": -1,
+        "clangamesmaxed_OCT-NOV_2026": -1,
+        "clanscore_OCT-NOV_2026": -1
     },
     "periods": [
         "OCT-NOV_2024",
@@ -313,14 +318,14 @@
         "total_seasons": 24
     },
     "rankings": {
-        "rating": "B-",
+        "rating": "C+",
         "ranks": {
             "War Attack": {
-                "rank": 23,
+                "rank": 24,
                 "total_players": 86
             },
             "Clan Capital": {
-                "rank": 57,
+                "rank": 58,
                 "total_players": 86
             },
             "Clan Games": {
@@ -332,30 +337,30 @@
                 "total_players": 86
             },
             "Clan Score": {
-                "rank": 38,
+                "rank": 39,
                 "total_players": 86
             }
         },
         "comparison": {
             "War Attack": {
                 "player": 24,
-                "clan_average": 30.94
+                "clan_average": 32.17
             },
             "Clan Capital": {
                 "player": 5,
-                "clan_average": 75.14
+                "clan_average": 77.35
             },
             "Clan Games": {
                 "player": 14,
-                "clan_average": 2.65
+                "clan_average": 2.72
             },
             "Clan Games Maxed": {
                 "player": 3,
-                "clan_average": 1.03
+                "clan_average": 1.05
             },
             "Clan Score": {
                 "player": 46,
-                "clan_average": 109.77
+                "clan_average": 113.29
             }
         }
     },
@@ -2344,11 +2349,11 @@
                         "Clan Score"
                     ],
                     "y": [
-                        30.94,
-                        75.14,
-                        2.65,
-                        1.03,
-                        109.77
+                        32.17,
+                        77.35,
+                        2.72,
+                        1.05,
+                        113.29
                     ],
                     "type": "bar"
                 }

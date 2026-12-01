@@ -1690,5 +1690,14 @@
         "clangames": "7",
         "clangamesmaxed": "1",
         "clanscore": "130"
+    },
+    {
+        "srno": "189",
+        "name": "Dewan",
+        "warattack": "25",
+        "clancapital": "5",
+        "clangames": "14",
+        "clangamesmaxed": "3",
+        "clanscore": "47"
     }
 ]

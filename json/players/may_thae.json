@@ -135,7 +135,12 @@
         "clancapital_SEP-OCT_2026": -1,
         "clangames_SEP-OCT_2026": -1,
         "clangamesmaxed_SEP-OCT_2026": -1,
-        "clanscore_SEP-OCT_2026": -1
+        "clanscore_SEP-OCT_2026": -1,
+        "warattack_OCT-NOV_2026": 0,
+        "clancapital_OCT-NOV_2026": 0,
+        "clangames_OCT-NOV_2026": 0,
+        "clangamesmaxed_OCT-NOV_2026": 0,
+        "clanscore_OCT-NOV_2026": 0
     },
     "periods": [
         "MAR-APR_2025",
@@ -147,7 +152,17 @@
         "SEP-OCT_2025",
         "OCT-NOV_2025",
         "NOV-DEC_2025",
-        "DEC-JAN_2026"
+        "DEC-JAN_2026",
+        "JAN-FEB_2026",
+        "FEB-MAR_2026",
+        "MAR-APR_2026",
+        "APR-MAY_2026",
+        "MAY-JUN_2026",
+        "JUN-JUL_2026",
+        "JUL-AUG_2026",
+        "AUG-SEP_2026",
+        "SEP-OCT_2026",
+        "OCT-NOV_2026"
     ],
     "metrics": {
         "War Attack": [
@@ -160,6 +175,16 @@
             null,
             null,
             0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             0
         ],
         "Clan Capital": [
@@ -172,6 +197,16 @@
             null,
             null,
             0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             0
         ],
         "Clan Games": [
@@ -184,6 +219,16 @@
             null,
             null,
             0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             0
         ],
         "Clan Games Maxed": [
@@ -196,6 +241,16 @@
             null,
             null,
             0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             0
         ],
         "Clan Score": [
@@ -208,6 +263,16 @@
             null,
             null,
             0,
+            0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
             0
         ]
     },
@@ -220,19 +285,19 @@
             "Clan Score": 53
         },
         "averages": {
-            "War Attack": 0.5,
-            "Clan Capital": 5.5,
-            "Clan Games": 0.38,
-            "Clan Games Maxed": 0.25,
-            "Clan Score": 6.62
+            "War Attack": 0.44,
+            "Clan Capital": 4.89,
+            "Clan Games": 0.33,
+            "Clan Games Maxed": 0.22,
+            "Clan Score": 5.89
         },
-        "total_seasons": 8
+        "total_seasons": 9
     },
     "rankings": {
         "rating": "B-",
         "ranks": {
             "War Attack": {
-                "rank": 48,
+                "rank": 47,
                 "total_players": 86
             },
             "Clan Capital": {
@@ -255,23 +320,23 @@
         "comparison": {
             "War Attack": {
                 "player": 4,
-                "clan_average": 30.94
+                "clan_average": 32.17
             },
             "Clan Capital": {
                 "player": 44,
-                "clan_average": 75.14
+                "clan_average": 77.35
             },
             "Clan Games": {
                 "player": 3,
-                "clan_average": 2.65
+                "clan_average": 2.72
             },
             "Clan Games Maxed": {
                 "player": 2,
-                "clan_average": 1.03
+                "clan_average": 1.05
             },
             "Clan Score": {
                 "player": 53,
-                "clan_average": 109.77
+                "clan_average": 113.29
             }
         }
     },
@@ -299,7 +364,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         2,
@@ -311,6 +386,16 @@
                         null,
                         null,
                         0,
+                        0,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
                         0
                     ],
                     "type": "scatter"
@@ -336,7 +421,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         18,
@@ -348,6 +443,16 @@
                         null,
                         null,
                         0,
+                        0,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
                         0
                     ],
                     "type": "scatter"
@@ -373,7 +478,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         1,
@@ -385,6 +500,16 @@
                         null,
                         null,
                         0,
+                        0,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
                         0
                     ],
                     "type": "scatter"
@@ -410,7 +535,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         1,
@@ -422,6 +557,16 @@
                         null,
                         null,
                         0,
+                        0,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
                         0
                     ],
                     "type": "scatter"
@@ -447,7 +592,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         22,
@@ -459,6 +614,16 @@
                         null,
                         null,
                         0,
+                        0,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
                         0
                     ],
                     "type": "scatter"
@@ -2120,11 +2285,11 @@
                         "Clan Score"
                     ],
                     "y": [
-                        30.94,
-                        75.14,
-                        2.65,
-                        1.03,
-                        109.77
+                        32.17,
+                        77.35,
+                        2.72,
+                        1.05,
+                        113.29
                     ],
                     "type": "bar"
                 }
@@ -2935,7 +3100,17 @@
                         "SEP-OCT_2025",
                         "OCT-NOV_2025",
                         "NOV-DEC_2025",
-                        "DEC-JAN_2026"
+                        "DEC-JAN_2026",
+                        "JAN-FEB_2026",
+                        "FEB-MAR_2026",
+                        "MAR-APR_2026",
+                        "APR-MAY_2026",
+                        "MAY-JUN_2026",
+                        "JUN-JUL_2026",
+                        "JUL-AUG_2026",
+                        "AUG-SEP_2026",
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         "War Attack",
@@ -2955,6 +3130,16 @@
                             null,
                             null,
                             0,
+                            0,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
                             0
                         ],
                         [
@@ -2967,6 +3152,16 @@
                             null,
                             null,
                             0,
+                            0,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
                             0
                         ],
                         [
@@ -2979,6 +3174,16 @@
                             null,
                             null,
                             0,
+                            0,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
                             0
                         ],
                         [
@@ -2991,6 +3196,16 @@
                             null,
                             null,
                             0,
+                            0,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
                             0
                         ],
                         [
@@ -3003,6 +3218,16 @@
                             null,
                             null,
                             0,
+                            0,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
                             0
                         ]
                     ],

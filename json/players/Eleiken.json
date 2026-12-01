@@ -135,7 +135,12 @@
         "clancapital_SEP-OCT_2026": 0,
         "clangames_SEP-OCT_2026": 0,
         "clangamesmaxed_SEP-OCT_2026": 0,
-        "clanscore_SEP-OCT_2026": 1
+        "clanscore_SEP-OCT_2026": 1,
+        "warattack_OCT-NOV_2026": 4,
+        "clancapital_OCT-NOV_2026": 12,
+        "clangames_OCT-NOV_2026": 1,
+        "clangamesmaxed_OCT-NOV_2026": 0,
+        "clanscore_OCT-NOV_2026": 17
     },
     "periods": [
         "JUL-AUG_2024",
@@ -164,7 +169,8 @@
         "JUN-JUL_2026",
         "JUL-AUG_2026",
         "AUG-SEP_2026",
-        "SEP-OCT_2026"
+        "SEP-OCT_2026",
+        "OCT-NOV_2026"
     ],
     "metrics": {
         "War Attack": [
@@ -194,7 +200,8 @@
             13,
             10,
             1,
-            1
+            1,
+            4
         ],
         "Clan Capital": [
             12,
@@ -223,7 +230,8 @@
             24,
             18,
             0,
-            0
+            0,
+            12
         ],
         "Clan Games": [
             1,
@@ -252,7 +260,8 @@
             1,
             0,
             0,
-            0
+            0,
+            1
         ],
         "Clan Games Maxed": [
             0,
@@ -270,6 +279,7 @@
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -310,25 +320,26 @@
             38,
             28,
             1,
-            1
+            1,
+            17
         ]
     },
     "summary": {
         "totals": {
-            "War Attack": 195,
-            "Clan Capital": 294,
-            "Clan Games": 15,
+            "War Attack": 199,
+            "Clan Capital": 306,
+            "Clan Games": 16,
             "Clan Games Maxed": 2,
-            "Clan Score": 506
+            "Clan Score": 523
         },
         "averages": {
-            "War Attack": 7.22,
-            "Clan Capital": 10.89,
-            "Clan Games": 0.56,
+            "War Attack": 7.11,
+            "Clan Capital": 10.93,
+            "Clan Games": 0.57,
             "Clan Games Maxed": 0.07,
-            "Clan Score": 18.74
+            "Clan Score": 18.68
         },
-        "total_seasons": 27
+        "total_seasons": 28
     },
     "rankings": {
         "rating": "S",
@@ -356,24 +367,24 @@
         },
         "comparison": {
             "War Attack": {
-                "player": 195,
-                "clan_average": 30.94
+                "player": 199,
+                "clan_average": 32.17
             },
             "Clan Capital": {
-                "player": 294,
-                "clan_average": 75.14
+                "player": 306,
+                "clan_average": 77.35
             },
             "Clan Games": {
-                "player": 15,
-                "clan_average": 2.65
+                "player": 16,
+                "clan_average": 2.72
             },
             "Clan Games Maxed": {
                 "player": 2,
-                "clan_average": 1.03
+                "clan_average": 1.05
             },
             "Clan Score": {
-                "player": 506,
-                "clan_average": 109.77
+                "player": 523,
+                "clan_average": 113.29
             }
         }
     },
@@ -418,7 +429,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         6,
@@ -447,7 +459,8 @@
                         13,
                         10,
                         1,
-                        1
+                        1,
+                        4
                     ],
                     "type": "scatter"
                 },
@@ -489,7 +502,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         12,
@@ -518,7 +532,8 @@
                         24,
                         18,
                         0,
-                        0
+                        0,
+                        12
                     ],
                     "type": "scatter"
                 },
@@ -560,7 +575,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         1,
@@ -589,7 +605,8 @@
                         1,
                         0,
                         0,
-                        0
+                        0,
+                        1
                     ],
                     "type": "scatter"
                 },
@@ -631,7 +648,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         0,
@@ -649,6 +667,7 @@
                         0,
                         0,
                         1,
+                        0,
                         0,
                         0,
                         0,
@@ -702,7 +721,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         19,
@@ -731,7 +751,8 @@
                         38,
                         28,
                         1,
-                        1
+                        1,
+                        17
                     ],
                     "type": "scatter"
                 }
@@ -1569,7 +1590,7 @@
                     "showlegend": true,
                     "values": {
                         "dtype": "i2",
-                        "bdata": "wwAmAQ8AAgD6AQ=="
+                        "bdata": "xwAyARAAAgALAg=="
                     },
                     "type": "pie"
                 }
@@ -2374,11 +2395,11 @@
                         "Clan Score"
                     ],
                     "y": [
-                        195,
-                        294,
-                        15,
+                        199,
+                        306,
+                        16,
                         2,
-                        506
+                        523
                     ],
                     "type": "bar"
                 },
@@ -2392,11 +2413,11 @@
                         "Clan Score"
                     ],
                     "y": [
-                        30.94,
-                        75.14,
-                        2.65,
-                        1.03,
-                        109.77
+                        32.17,
+                        77.35,
+                        2.72,
+                        1.05,
+                        113.29
                     ],
                     "type": "bar"
                 }
@@ -3224,7 +3245,8 @@
                         "JUN-JUL_2026",
                         "JUL-AUG_2026",
                         "AUG-SEP_2026",
-                        "SEP-OCT_2026"
+                        "SEP-OCT_2026",
+                        "OCT-NOV_2026"
                     ],
                     "y": [
                         "War Attack",
@@ -3261,7 +3283,8 @@
                             13,
                             10,
                             1,
-                            1
+                            1,
+                            4
                         ],
                         [
                             12,
@@ -3290,7 +3313,8 @@
                             24,
                             18,
                             0,
-                            0
+                            0,
+                            12
                         ],
                         [
                             1,
@@ -3319,7 +3343,8 @@
                             1,
                             0,
                             0,
-                            0
+                            0,
+                            1
                         ],
                         [
                             0,
@@ -3337,6 +3362,7 @@
                             0,
                             0,
                             1,
+                            0,
                             0,
                             0,
                             0,
@@ -3377,7 +3403,8 @@
                             38,
                             28,
                             1,
-                            1
+                            1,
+                            17
                         ]
                     ],
                     "type": "heatmap"
